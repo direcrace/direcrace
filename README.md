@@ -75,6 +75,8 @@ The [official package index](https://github.com/direcrace/dnew-pakete) is curate
 
 An experimental operating system based on Arch Linux.
 
+however i discontinued it but it will be from scratch in Dnew.
+
 <br>
 
 ## Tools and interests
