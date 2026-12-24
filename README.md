@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dnew-logo.png" alt="Dnew" width="140" />
+<img src="assets/dnew-logo.png" alt="Dnew" width="96" />
 
 # Nero
 
@@ -10,75 +10,45 @@ Independent Developer · Meros Basement
 
 ---
 
-## Introduction
-
-I build software under **Meros Basement**, an independent development organization and ecosystem.  
-My work centers on programming languages, operating systems, and the tooling that surrounds them.  
-I am also drawn to interface design, digital art, and character design.
+> Programming should feel like expressing instructions, not deciphering syntax.
 
 ## About
 
-- **Identity:** Independent Developer
-- **Organization:** Meros Basement
-- **Focus:** Software development, programming languages, operating systems, game development
-- **Creative interests:** UI/UX design, digital art, character design
-- **Status:** Building in public, iteratively, with documentation as source of truth
+I build software under **Meros Basement**, an independent development organization and ecosystem.  
+My work centers on programming languages, operating systems, and the tooling around them, alongside UI/UX and visual design.
 
-## Featured Projects
+## Projects
 
 ### Dnew
+A general-purpose programming language. *“For everyone and everything.”*  
+Readability-first: instructions read like statements. Alpha. C backend, self-hosting in progress.
 
-A general-purpose programming language.
-
-> "For everyone and everything."
-
-Original design principle: a language where you describe what happens.
-
-Dnew takes human readability seriously. Instructions read like statements, declarations like assertions, conditions like subordinate clauses. It is currently in **Alpha** development, interpreted prototype with a C backend, and aims to become self-hosting.
-
-- **Status:** Alpha (interpreter + C backend; self-hosting bootstrap stage 1 complete)
-- **Tests:** 173 passing
-- **Long-term goal:** self-hosting compiler, native programs without Rust
-
-<img src="assets/dnew-icon.png" alt="Dnew icon" width="64" />
+<img src="assets/dnew-icon.png" alt="Dnew" width="32" />
 
 ### ExistØS
-
-An experimental operating system based on Arch Linux. Early-stage exploration of system-level design.
+Experimental operating system based on Arch Linux.
 
 ### Meros Basement
-
-An independent software development organization and ecosystem. Home of Dnew, Syntax, and related tooling.
+Independent software organization and ecosystem. Home of Dnew and Syntax.
 
 ### Syntax
+Package manager for Dnew. `.syn` manifests, lockfiles, version checks, offline-capable API.
 
-The package manager for Dnew. Currently implemented as a conservative offline-capable API (manifest/lockfile parsing, version checks, consistency checks) with a CLI (`init`, `erhalte`, `pruefe`, `aktualisiere`, `entferne`, `liste`). Package format is `.syn` (text-based, deterministic, canonical writer).
+<img src="assets/syntax-icon.png" alt="Syntax" width="32" />
 
-<img src="assets/syntax-icon.png" alt="Syntax icon" width="64" />
+## Focus
 
-## Technologies & Interests
+- Dnew language and compiler
+- Syntax package manager
+- ExistØS
+- Developer tooling
 
-**Languages & systems:** Rust (compiler prototype), C (backend), Dnew  
-**Systems:** Linux (Arch-based), Windows, WSL  
-**Domains:** Language design, compiler construction, package management, OS development  
-**Creative:** UI/UX, digital art, character design
+## Philosophy
 
-## Current Development Focus
+Readability before convention. Explicit over implicit. Small, understandable architecture. Documentation is the source of truth.
 
-- Completing Dnew language features (error handling, `syntax`/`module` stdlib modules, `infrastruktur.fenster`)
-- Expanding the standard library and module mechanism (`hole`)
-- C backend maturity; LLVM as a future second backend
-- Syntax package manager robustness and documentation
+---
 
-## Development Philosophy
-
-- Readability before convention.
-- Explicit behavior over surprising implicit behavior.
-- Small, understandable architecture.
-- Every feature needs a clear purpose and tests.
-- Documentation is the source of truth; decisions are logged.
-
-## Footer
-
-Nero · Meros Basement · Independent Developer  
-Placeholders: `[website]` `[contact]` `[repository links]`
+<div align="center">
+Nero · Meros Basement
+</div>
